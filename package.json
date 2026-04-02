@@ -1,0 +1,33 @@
+{
+  "name": "arxiv-digest-skill",
+  "version": "1.0.0",
+  "description": "A Claude Code skill and local TypeScript agent for generating Chinese arXiv digests on multi-agent LLM research.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "daily": "node dist/index.js"
+  },
+  "keywords": [
+    "arxiv",
+    "claude-code",
+    "claude-skill",
+    "llm",
+    "agents",
+    "multi-agent",
+    "typescript"
+  ],
+  "author": "Youyouqi",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "fast-xml-parser": "^5.5.9",
+    "openai": "^6.33.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}
